@@ -389,7 +389,7 @@ description: Plan and polish academic papers by establishing the research storyl
 
 ## 5. 不同章节的写作规范
 
-### 4.1 摘要
+### 5.1 摘要
 
 摘要应当形成完整、紧凑的研究叙事：
 
@@ -409,7 +409,7 @@ description: Plan and polish academic papers by establishing the research storyl
 - 选择最能证明研究价值的指标；
 - 中文和英文摘要的研究内容、数据范围和核心数字必须一致。
 
-### 4.2 引言
+### 5.2 引言
 
 推荐采用以下逻辑：
 
@@ -424,7 +424,7 @@ description: Plan and polish academic papers by establishing the research storyl
 - 最后一段自然引出本文方法；
 - 贡献点应简洁、具体，并与后文一一对应。
 
-### 4.3 相关工作
+### 5.3 相关工作
 
 采用问题和研究方向组织文献，不要写成逐篇论文摘要。
 
@@ -441,7 +441,7 @@ description: Plan and polish academic papers by establishing the research storyl
 
 文献综述不需要人为制造研究空白。已有工作做到什么程度，就准确写到什么程度。
 
-### 4.4 方法章节
+### 5.4 方法章节
 
 每个方法小节按照以下逻辑组织：
 
@@ -456,7 +456,7 @@ description: Plan and polish academic papers by establishing the research storyl
 - 常规公式可以保留，但不应为了增加数学形式而引入无意义公式；
 - 附录用于容纳较长的参数、推导和实现细节，不要把核心方法推到附录。
 
-### 4.5 实验设置
+### 5.5 实验设置
 
 实验设置应当充分，但不能成为实验日志。
 
@@ -474,7 +474,7 @@ description: Plan and polish academic papers by establishing the research storyl
 
 随机种子、内部文件路径、接口返回记录等通常放在附录或补充材料。
 
-### 4.6 实验结果与分析
+### 5.6 实验结果与分析
 
 这是最容易出现数字堆砌和防御性写作的部分。
 
@@ -495,7 +495,7 @@ description: Plan and polish academic papers by establishing the research storyl
 
 主结果表只展示支撑当前小节论点的对照，辅助消融和内部配置放到其他位置。
 
-### 4.7 讨论
+### 5.7 讨论
 
 讨论不是重复实验结果。
 
@@ -509,7 +509,7 @@ description: Plan and polish academic papers by establishing the research storyl
 
 不要反复解释统计口径和数据处理过程。
 
-### 4.8 结论
+### 5.8 结论
 
 结论应当简洁地概括：
 
