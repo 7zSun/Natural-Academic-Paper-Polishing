@@ -4,7 +4,9 @@
 
 **核心原则：先明确要解决什么问题，再决定如何验证和实现；先确定每一部分要表达什么，再进行语言润色。**
 
-[查看完整 Skill：SKILL.md](./SKILL.md)
+[查看完整 Skill：SKILL.md](./SKILL.md) · [阅读《论文的形成与凝练》](./PAPER_DEVELOPMENT.md)
+
+如果手头已有一批实验，却还说不清论文的核心贡献，可以先读《论文的形成与凝练》。它从一个反常结果讲起，说明怎样检验解释、调整方法，再把证据写成一篇论文。
 
 ## 1. 设计目标
 
@@ -147,8 +149,9 @@ Baseline 选择、论文写作，还是审稿与 Rebuttal。
 
 ```text
 Natural-Academic-Paper-Polishing/
-├── README.md   # 项目介绍、工作流程与使用说明
-└── SKILL.md    # 完整的科研工作与论文写作规范
+├── README.md              # 项目介绍、工作流程与使用说明
+├── PAPER_DEVELOPMENT.md   # 论文的形成与凝练
+└── SKILL.md               # 完整的科研工作与论文写作规范
 ```
 
 ## 9. 适用范围
